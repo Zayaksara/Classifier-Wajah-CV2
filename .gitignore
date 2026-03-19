@@ -1,0 +1,19 @@
+# Dataset folder
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained model
+classifier.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
